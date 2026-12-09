@@ -7,7 +7,7 @@ Sitio web oficial de **Formula Sivar**, la comunidad de Fórmula 1 y Motor Sport
 ## Contenido del sitio
 
 - **Inicio (`index.html`):** presentación de la comunidad, accesos a redes sociales, próximos eventos y calendario de la temporada.
-- **Calendario 2026 (`temp-2026.html`):** calendario interactivo de carreras y actividades.
+- **Calendario de temporada (`temp-2026.html`):** calendario interactivo de carreras y actividades (contenido 2027).
 - **Grandes Premios (`gp-brasil.html`, etc.):** páginas de cobertura por evento con diseño dedicado.
 - **Podcast (`podcast.html`):** episodios y enlaces de escucha.
 - **Radio (`radio.html`):** reproductor y banners destacados en el home.

@@ -4,675 +4,959 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GP São Paulo 2026 Viaje desde El Salvador | Formula Sivar</title>
+    <title>Así vivimos el GP de Brasil 2026 | Formula Sivar</title>
     <meta name="description"
-        content="Viaje grupal oficial al GP de São Paulo 2026 en Interlagos con Formula Sivar: vuelo, hotel, Tribuna G, traslados y city tour. Reserva con $300 desde San Salvador." />
+        content="Revive el viaje de Formula Sivar al GP de São Paulo 2026 en Interlagos: fotos, lluvia, podio y la comunidad salvadoreña viviendo la Fórmula 1." />
     <link rel="icon" href="assets/icons/favicon.png" type="image/png" />
     <link rel="canonical" href="https://formulasivar.com/gp-brasil.html" />
-    <meta name="theme-color" content="#121212" />
+    <meta name="theme-color" content="#0b0b0d" />
     <meta name="robots" content="index, follow" />
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="article" />
     <meta property="og:locale" content="es_SV" />
     <meta property="og:site_name" content="Formula Sivar" />
     <meta property="og:url" content="https://formulasivar.com/gp-brasil.html" />
-    <meta property="og:title" content="GP São Paulo 2026 Viaje desde El Salvador | Formula Sivar" />
+    <meta property="og:title" content="Así vivimos el GP de Brasil 2026 | Formula Sivar" />
     <meta property="og:description"
-        content="Vive el GP de Brasil en Interlagos, Tribuna G, con logística resuelta. Inversión $3,000 USD, reserva $300." />
-    <meta property="og:image" content="https://formulasivar.com/assets/images/glasscards/saopablobaner.webp" />
-    <meta property="og:image:alt" content="Viaje al GP de São Paulo 2026 con Formula Sivar" />
+        content="La comunidad salvadoreña en Interlagos: lluvia, podio y una carrera inolvidable. Revive el GP de São Paulo 2026 con Formula Sivar." />
+    <meta property="og:image" content="https://formulasivar.com/assets/images/gp-brasil/hero-interlagos.webp" />
+    <meta property="og:image:alt" content="Monoplazas de Fórmula 1 bajo la lluvia en Interlagos" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="GP São Paulo 2026 Viaje desde El Salvador | Formula Sivar" />
+    <meta name="twitter:title" content="Así vivimos el GP de Brasil 2026 | Formula Sivar" />
     <meta name="twitter:description"
-        content="Vive el GP de Brasil en Interlagos, Tribuna G, con logística resuelta. Inversión $3,000 USD, reserva $300." />
-    <meta name="twitter:image" content="https://formulasivar.com/assets/images/glasscards/saopablobaner.webp" />
+        content="La comunidad salvadoreña en Interlagos: lluvia, podio y una carrera inolvidable." />
+    <meta name="twitter:image" content="https://formulasivar.com/assets/images/gp-brasil/hero-interlagos.webp" />
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "SportsEvent",
-        "name": "GP São Paulo 2026 - Viaje grupal Formula Sivar",
-        "sport": "Fórmula 1",
-        "location": { "@type": "Place", "name": "Autódromo José Carlos Pace, Interlagos, São Paulo" },
-        "startDate": "2026-11-05",
-        "endDate": "2026-11-10",
-        "organizer": { "@id": "https://formulasivar.com/#org" },
-        "offers": { "@type": "Offer", "price": "3000", "priceCurrency": "USD", "availability": "https://schema.org/LimitedAvailability", "url": "https://formulasivar.com/gp-brasil.html" }
+        "@type": "Article",
+        "headline": "Así vivimos el GP de Brasil 2026",
+        "description": "Crónica del viaje de Formula Sivar al GP de São Paulo 2026 en Interlagos: fotos, lluvia, podio y comunidad.",
+        "image": "https://formulasivar.com/assets/images/gp-brasil/hero-interlagos.webp",
+        "datePublished": "2026-11-12",
+        "dateModified": "2026-12-09",
+        "author": { "@type": "Organization", "name": "Formula Sivar", "url": "https://formulasivar.com/" },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Formula Sivar",
+            "logo": { "@type": "ImageObject", "url": "https://formulasivar.com/assets/icons/favicon.png" }
+        },
+        "about": "GP de São Paulo 2026 en el Autódromo José Carlos Pace, Interlagos"
     }
     </script>
 
-    <link rel="stylesheet" href="css/global.css?v=3">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/global.css?v=4" />
+
+    <noscript>
+        <style>
+            .reveal { opacity: 1 !important; transform: none !important; }
+        </style>
+    </noscript>
 
     <style>
+        :root {
+            --brasil-green: #00c46a;
+            --brasil-yellow: #ffe45c;
+            --brasil-blue: #0b2a6b;
+            --recap-bg: #0b0b0d;
+            --recap-line: rgba(255, 255, 255, 0.1);
+            --recap-soft: rgba(255, 255, 255, 0.62);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
         /* =========================================
-   EFECTO VITREO EN EL CONTENEDOR PRINCIPAL
-   ========================================= */
-
-/* =========================================
-   FONDO DE PÁGINA (BANNER) COMO EN EL INDEX
-   ========================================= */
-    .banner-top {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100vh;
-        object-fit: cover;
-        opacity: 0.8;
-        z-index: -1;
-        pointer-events: none;
-        -webkit-mask-image: linear-gradient(to top, transparent 0%, black 17%);
-        mask-image: linear-gradient(to top, transparent 0%, black 17%);
-    }
-
-    .banner-top-desktop {
-        display: none;
-        opacity: 0.7;
-    }
-
-    @media (min-width: 1024px) {
-        .banner-top-mobile {
-            display: none;
+           SCROLLBAR DISCRETA (DESKTOP)
+           ========================================= */
+        /* Firefox: barra fina y semitransparente */
+        @supports (-moz-appearance: none) {
+            html {
+                scrollbar-width: thin;
+                scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+            }
         }
 
-        .banner-top-desktop {
-            display: block;
+        /* Chrome / Edge / Safari: burbuja flotante semitransparente */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
         }
-    }
 
-    /* =========================================
-   1. RESET Y BASE
-   ========================================= */
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background-color: rgba(255, 255, 255, 0.25);
+            border: 2px solid transparent;
+            border-radius: 999px;
+            background-clip: content-box;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background-color: rgba(255, 255, 255, 0.45);
+        }
+
         body {
-            background-color: var(--color-bg);
-            margin: 0;
-            padding: 0;
+            background:
+                radial-gradient(circle at 8% 8%, rgba(0, 196, 106, 0.11), transparent 30%),
+                radial-gradient(circle at 92% 22%, rgba(255, 228, 92, 0.07), transparent 26%),
+                var(--recap-bg);
+            color: var(--color-text-main);
             overflow-x: hidden;
         }
 
-        /* BANNER Y HEADER */
-        .hero-banner {
+        /* =========================================
+           NAV
+        ========================================= */
+        .recap-nav {
             position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 50vh;
-            background-image: url('assets/images/glasscards/saopablobaner.webp');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            z-index: -1;
-            box-shadow: inset 0 -50px 50px rgba(0, 0, 0, 0.8);
-            -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
-            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
-        }
-
-        .linear-header {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            z-index: 10;
+            inset: 0 0 auto 0;
+            z-index: 60;
             display: flex;
             align-items: center;
-            justify-content: center;
-            flex-wrap: nowrap;
-            gap: clamp(10px, 2vw, 20px);
-            padding: 18px 0;
-            transition: padding 0.3s ease, background 0.3s ease, backdrop-filter 0.3s ease;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 18px clamp(16px, 4vw, 48px);
+            transition: background 0.3s ease, padding 0.3s ease, border-color 0.3s ease;
+            border-bottom: 1px solid transparent;
         }
 
-        /* Estado al hacer scroll: la barra se encoge y se pone compacta */
-        .linear-header.scrolled {
-            padding: 8px 0;
-            background: rgba(8, 8, 12, 0.6);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        .recap-nav.scrolled {
+            padding-top: 10px;
+            padding-bottom: 10px;
+            background: rgba(8, 8, 12, 0.72);
+            border-bottom-color: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
         }
 
-        /* LOGOS (Mismo estilo que el índice) */
-        .header-logo {
-            display: block;
-            width: auto;
-            max-width: none;
+        .brand-link {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .brand-logo {
+            width: clamp(70px, 9vw, 108px);
             height: auto;
-            object-fit: contain;
-            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.8));
-            transition: transform 0.3s ease, width 0.3s ease;
+            filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.7));
         }
 
-        .header-logo:hover {
-            transform: scale(1.05);
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 14px;
         }
 
-        .logo-sivar,
-        .logo-casus {
-            width: clamp(90px, 15vw, 120px) !important;
+        .nav-chip,
+        .nav-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 12px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(255, 255, 255, 0.06);
+            font-size: 0.66rem;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.72);
+            white-space: nowrap;
+            transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
         }
 
-        /* El logo de Sivar se ve un poco más pequeño que el de Casus */
-        .logo-sivar {
-            width: clamp(72px, 12vw, 95px) !important;
+        .nav-back-icon {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
         }
 
-        .linear-header.scrolled .logo-sivar,
-        .linear-header.scrolled .logo-casus {
-            width: clamp(55px, 6vw, 70px) !important;
+        .nav-chip {
+            display: none;
         }
 
-        .vs-divider {
-            color: rgba(255, 255, 255, 0.5);
-            font-size: 1.6rem;
-            font-weight: 300;
-            transform: scale(1);
-            transition: font-size 0.3s ease;
-        }
-
-        .linear-header.scrolled .vs-divider {
-            font-size: 1.2rem;
+        .nav-chip:hover,
+        .nav-back:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: rgba(255, 255, 255, 0.24);
+            color: #fff;
         }
 
         /* =========================================
-           2. CONTENEDOR PRINCIPAL
-           ========================================= */
-        .content-wrapper {
+           HERO
+        ========================================= */
+        .hero {
             position: relative;
-            z-index: 1;
-            margin-top: 45vh;
             min-height: 100vh;
-
-            /* AQUÍ ESTÁ EL AJUSTE DE MÁRGENES QUE PEDISTE */
-            padding: 40px clamp(20px, 8vw, 100px);
-
-            border-radius: 30px 30px 0 0;
-
-            /* EFECTO VITREO */
-            background:
-                linear-gradient(180deg,
-                    rgba(255, 255, 255, 0.06),
-                    rgba(8, 8, 12, 0.65));
-
-            backdrop-filter: blur(20px) saturate(160%);
-            -webkit-backdrop-filter: blur(20px) saturate(160%);
-
-            border: 1px solid rgba(255, 255, 255, 0.12);
-            border-bottom: none;
-
-            box-shadow:
-                inset 0 1px 0 rgba(255, 255, 255, 0.12),
-                0 -10px 30px rgba(0, 0, 0, 0.8);
+            min-height: 100svh;
+            display: flex;
+            align-items: flex-end;
+            padding: 0 clamp(20px, 7vw, 96px) clamp(64px, 10vh, 112px);
+            overflow: hidden;
+            isolation: isolate;
         }
 
-        /* Bandera solo en el 15% superior del contenedor, desvaneciéndose */
-        .content-wrapper::before {
-            content: '';
+        .hero-img {
             position: absolute;
-            top: 0;
-            left: 0;
+            inset: 0;
             width: 100%;
-            height: 15%;
-            background-image:
-                linear-gradient(to bottom, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.2)),
-                url('assets/images/brasil-flag.webp');
-            background-size: cover, cover;
-            background-position: center top;
-            background-repeat: no-repeat;
-
-            /* Blur sobre la bandera para que el texto resalte */
-            backdrop-filter: blur(4px);
-            -webkit-backdrop-filter: blur(4px);
-
-            border-radius: 30px 30px 0 0;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 44%;
             z-index: 0;
-            -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
-            mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+            animation: hero-zoom 20s ease-out forwards;
+        }
+
+        @keyframes hero-zoom {
+            from { transform: scale(1.12); }
+            to { transform: scale(1.02); }
+        }
+
+        .hero-shade {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background:
+                linear-gradient(to top, var(--recap-bg) 0%, rgba(11, 11, 13, 0.72) 28%, rgba(11, 11, 13, 0.22) 66%, rgba(11, 11, 13, 0.42) 100%),
+                linear-gradient(to right, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.18) 62%, rgba(0, 0, 0, 0.25) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 940px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin-bottom: 18px;
+            color: #b8f5d7;
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 2.6px;
+            text-transform: uppercase;
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--brasil-green);
+            box-shadow: 0 0 0 0 rgba(0, 196, 106, 0.6);
+            animation: pulse-dot 2.2s ease-out infinite;
+        }
+
+        @keyframes pulse-dot {
+            0% { box-shadow: 0 0 0 0 rgba(0, 196, 106, 0.55); }
+            70% { box-shadow: 0 0 0 12px rgba(0, 196, 106, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 196, 106, 0); }
+        }
+
+        .hero h1 {
+            margin: 0;
+            font-size: clamp(3.2rem, 9.5vw, 8.2rem);
+            font-weight: 900;
+            line-height: 0.88;
+            letter-spacing: clamp(-4px, -0.35vw, -1px);
+            text-transform: uppercase;
+            text-shadow: 0 10px 45px rgba(0, 0, 0, 0.55);
+        }
+
+        .hero h1 span {
+            display: inline-block;
+            background: linear-gradient(100deg, #ffffff 0%, var(--brasil-yellow) 46%, var(--brasil-green) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+        }
+
+        .hero-sub {
+            max-width: 560px;
+            margin: 22px 0 0;
+            color: rgba(255, 255, 255, 0.72);
+            font-size: clamp(0.98rem, 1.7vw, 1.16rem);
+            line-height: 1.65;
+            text-wrap: pretty;
+        }
+
+        .hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 26px;
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            min-height: 34px;
+            padding: 7px 13px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            color: rgba(255, 255, 255, 0.82);
+            font-size: 0.66rem;
+            font-weight: 700;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+        }
+
+        .scroll-cue {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 36px;
+            color: rgba(255, 255, 255, 0.62);
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .scroll-cue span {
+            display: inline-grid;
+            place-items: center;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            animation: cue-bounce 2s ease-in-out infinite;
+        }
+
+        @keyframes cue-bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(5px); }
+        }
+
+        .hero-credit {
+            position: absolute;
+            right: clamp(20px, 5vw, 60px);
+            bottom: 26px;
+            z-index: 2;
+            color: rgba(255, 255, 255, 0.45);
+            font-size: 0.66rem;
+            letter-spacing: 0.4px;
+        }
+
+        .hero-credit a {
+            color: rgba(255, 255, 255, 0.75);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        /* =========================================
+           MAIN + BENTO
+        ========================================= */
+        .recap-main {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: clamp(52px, 8vw, 100px) clamp(18px, 4vw, 44px) 30px;
+        }
+
+        .recap-heading {
+            max-width: 820px;
+            margin-bottom: clamp(34px, 5vw, 58px);
+        }
+
+        .kicker {
+            margin: 0 0 12px;
+            color: var(--brasil-yellow);
+            font-size: 0.7rem;
+            font-weight: 800;
+            letter-spacing: 2.8px;
+            text-transform: uppercase;
+        }
+
+        .recap-heading h2 {
+            margin: 0;
+            font-size: clamp(2.15rem, 5.4vw, 4.5rem);
+            font-weight: 900;
+            line-height: 0.98;
+            letter-spacing: -1.5px;
+            text-transform: uppercase;
+        }
+
+        .recap-heading h2 span {
+            color: var(--brasil-green);
+        }
+
+        .lead {
+            max-width: 680px;
+            margin: 20px 0 0;
+            color: var(--recap-soft);
+            font-size: clamp(0.94rem, 1.6vw, 1.06rem);
+            line-height: 1.7;
+            text-wrap: pretty;
+        }
+
+        .bento {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            grid-auto-rows: 165px;
+            grid-auto-flow: dense;
+            gap: 18px;
+        }
+
+        .card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 28px;
+            border: 1px solid var(--recap-line);
+            box-shadow: 0 22px 55px rgba(0, 0, 0, 0.42);
+        }
+
+        /* Neutraliza las reglas globales de .glass-card / .photo-card
+           para que el grid bento controle el tamaño de cada tarjeta. */
+        .recap-main .glass-card,
+        .recap-main .photo-card {
+            width: 100%;
+            max-width: none;
+            margin: 0;
+            aspect-ratio: auto;
+            min-height: 0;
+        }
+
+        .recap-main .photo-card {
+            display: block;
+            padding: 0;
+        }
+
+        .recap-main .photo-card::before {
+            display: none;
+        }
+
+        .glass-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: clamp(20px, 2.6vw, 32px);
+            background:
+                linear-gradient(145deg, rgba(255, 255, 255, 0.085), rgba(12, 12, 16, 0.6));
+            backdrop-filter: blur(18px) saturate(150%);
+            -webkit-backdrop-filter: blur(18px) saturate(150%);
+            box-shadow:
+                inset 0 1px 0 rgba(255, 255, 255, 0.12),
+                0 22px 55px rgba(0, 0, 0, 0.42);
+        }
+
+        .glass-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 18% 0%, rgba(255, 255, 255, 0.12), transparent 48%);
             pointer-events: none;
         }
 
-        /* Oscurezco la zona de la bandera para que el texto se lea bien */
-        .content-wrapper .trip-header {
+        .glass-card > * {
             position: relative;
             z-index: 1;
         }
 
-        /* HEADER DEL VIAJE */
-        .trip-header {
-            position: relative;
-            text-align: center;
-            margin-bottom: clamp(80px, 12vh, 140px);
-            margin-top: 0;
-            padding-top: clamp(30px, 5vh, 60px);
+        .intro-card {
+            grid-column: span 4;
+            grid-row: span 2;
         }
 
-        .trip-title {
-            font-size: clamp(2.5rem, 6vw, 4rem);
+        .intro-card h3 {
+            margin: 0 0 12px;
+            font-size: clamp(1.35rem, 2.4vw, 2rem);
+            line-height: 1.05;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+
+        .intro-card p {
             margin: 0;
-            line-height: 1;
-            background: linear-gradient(to right, #fff, #FFD700);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            color: var(--recap-soft);
+            font-size: clamp(0.86rem, 1.35vw, 0.98rem);
+            line-height: 1.65;
         }
 
-        .trip-subtitle {
-            color: var(--color-accent-cyan);
-            font-size: 0.8rem;
-            letter-spacing: 2px;
-            margin-bottom: 5px;
-            text-transform: uppercase;
-        }
-
-        .trip-meta {
-            margin-top: 15px;
-            color: #ffffff;
-            font-size: 1.1rem;
-            display: flex;
-            justify-content: center;
-            gap: 15px;
+        .intro-quote {
+            margin-top: 18px;
+            padding-left: 14px;
+            border-left: 2px solid var(--brasil-yellow);
+            color: #fff;
+            font-size: clamp(0.88rem, 1.4vw, 1rem);
             font-weight: 600;
+            line-height: 1.45;
         }
 
-        /* =========================================
-           3. ESTILOS DE COMPONENTES
-           ========================================= */
-        .glass-card-info {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(15px);
-            padding: 25px;
-            border-radius: 25px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        .stats-card {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px 12px;
+            width: 100%;
+        }
+
+        .stat .num {
+            display: block;
+            font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+            font-weight: 900;
+            line-height: 0.9;
+            letter-spacing: -1px;
+        }
+
+        .stat:nth-child(1) .num { color: var(--brasil-yellow); }
+        .stat:nth-child(2) .num { color: var(--brasil-green); }
+        .stat:nth-child(3) .num { color: var(--color-accent-cyan); }
+        .stat:nth-child(4) .num { color: #fff; }
+
+        .stat .label {
+            display: block;
+            margin-top: 6px;
+            color: rgba(255, 255, 255, 0.55);
+            font-size: 0.61rem;
+            font-weight: 700;
+            letter-spacing: 1.3px;
+            line-height: 1.35;
+            text-transform: uppercase;
+        }
+
+        /* FOTOS */
+        .photo-card {
+            margin: 0;
+            background: #111;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .photo-card img {
+            width: 100%;
             height: 100%;
-            /* Importante para que se estiren en Grid */
+            object-fit: cover;
+            transition: transform 0.8s cubic-bezier(0.2, 0.65, 0.2, 1), filter 0.8s ease;
         }
 
-        .glass-card-info h3 {
-            margin-top: 0;
-            color: #FFD700;
-            font-size: 1.2rem;
-            margin-bottom: 15px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
+        .photo-card:hover img {
+            transform: scale(1.07);
+            filter: saturate(1.12) brightness(1.04);
         }
 
-        .section-title {
-            font-size: 1.5rem;
-            border-left: 4px solid var(--color-accent-cyan);
-            padding-left: 15px;
-            margin: 0 0 25px 0;
-            /* Margen limpio para Grid */
+        .photo-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.82) 0%, rgba(0, 0, 0, 0.12) 55%, transparent 100%);
+            pointer-events: none;
+        }
+
+        .photo-card figcaption {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            padding: 18px;
+        }
+
+        .photo-tag {
+            align-self: flex-start;
+            padding: 4px 9px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, var(--brasil-yellow), #ffc300);
+            color: #171300;
+            font-size: 0.6rem;
+            font-weight: 900;
+            letter-spacing: 1.2px;
             text-transform: uppercase;
-            color: var(--color-text-main);
+        }
+
+        .photo-caption {
+            color: #fff;
+            font-size: clamp(0.78rem, 1.1vw, 0.9rem);
+            font-weight: 600;
+            line-height: 1.35;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+        }
+
+        .photo-group {
+            grid-column: span 3;
+            grid-row: span 3;
+        }
+
+        .photo-selfie {
+            grid-column: span 3;
+            grid-row: span 2;
+        }
+
+        .photo-fan {
+            grid-column: span 3;
+            grid-row: span 1;
+        }
+
+        .photo-kitkat {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        .photo-podium {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        .photo-lego {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        .photo-rain {
+            grid-column: span 3;
+            grid-row: span 2;
+        }
+
+        .photo-rain-fan {
+            grid-column: span 2;
+            grid-row: span 2;
         }
 
         /* TIMELINE */
+        .timeline-card {
+            grid-column: span 3;
+            grid-row: span 2;
+            padding: 16px 24px;
+        }
+
+        .timeline-card h3,
+        .thanks-card h3 {
+            margin: 0;
+            font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -0.2px;
+        }
+
         .timeline {
             position: relative;
-            margin: 10px 0;
+            margin-top: 6px;
             padding-left: 20px;
-            border-left: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .timeline::before {
+            content: "";
+            position: absolute;
+            top: 5px;
+            bottom: 5px;
+            left: 4px;
+            width: 1px;
+            background: linear-gradient(to bottom, var(--brasil-green), var(--brasil-yellow), transparent);
         }
 
         .timeline-item {
-            margin-bottom: 30px;
             position: relative;
-            padding-left: 20px;
+            padding-bottom: 3px;
+        }
+
+        .timeline-item:last-child {
+            padding-bottom: 0;
         }
 
         .timeline-item::before {
-            content: '';
+            content: "";
             position: absolute;
-            left: -26px;
-            top: 5px;
-            width: 10px;
-            height: 10px;
-            background: var(--color-accent-cyan);
+            top: 4px;
+            left: -19px;
+            width: 7px;
+            height: 7px;
             border-radius: 50%;
-            box-shadow: 0 0 10px var(--color-accent-cyan);
+            background: var(--brasil-yellow);
+            box-shadow: 0 0 10px rgba(255, 228, 92, 0.8);
         }
 
         .timeline-date {
-            font-size: 0.8rem;
-            color: var(--color-accent-cyan);
+            color: var(--brasil-yellow);
+            font-size: 0.56rem;
+            font-weight: 800;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+        }
+
+        .timeline-item h4 {
+            margin: 2px 0 1px;
+            font-size: 0.82rem;
             font-weight: 700;
-            margin-bottom: 5px;
         }
 
-        .timeline-content h4 {
-            margin: 0 0 5px 0;
-            font-size: 1.1rem;
-            color: var(--color-text-main);
-        }
-
-        .timeline-content p {
+        .timeline-item p {
             margin: 0;
-            font-size: 0.95rem;
-            color: var(--color-text-secondary);
+            color: rgba(255, 255, 255, 0.55);
+            font-size: 0.68rem;
+            line-height: 1.35;
         }
 
-
-
-        /* Estilo para que la barra de scroll sea bonita y sutil */
-        .grid-area-itin .timeline::-webkit-scrollbar {
-            width: 6px;
+        /* THANKS */
+        .thanks-card {
+            grid-column: span 4;
+            grid-row: span 2;
+            justify-content: space-between;
+            padding-bottom: 18px;
         }
 
-        .grid-area-itin .timeline::-webkit-scrollbar-thumb {
-            background: rgba(255, 215, 0, 0.3);
-            border-radius: 4px;
-        }
-
-        .grid-area-itin .timeline::-webkit-scrollbar-track {
-            background: rgba(255, 255, 255, 0.05);
-        }
-
-        .highlight-day .timeline-date {
-            color: #FFD700;
-        }
-
-        .highlight-day::before {
-            background: #FFD700;
-            box-shadow: 0 0 15px #FFD700;
-        }
-
-        /* LISTAS */
-        .details-box {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-
-        .check-list,
-        .cross-list,
-        .clean-list {
-            list-style: none;
-            padding: 0;
-            color: var(--color-text-secondary);
+        .thanks-card p {
+            max-width: 560px;
+            margin: 10px 0 0;
+            color: var(--recap-soft);
+            font-size: clamp(0.84rem, 1.3vw, 0.94rem);
             line-height: 1.6;
         }
 
-        .check-title {
-            color: #4caf50;
-            margin: 0 0 10px 0;
+        .thanks-footer {
             display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+
+        .casus-logo {
+            width: 130px;
+            height: auto;
+            opacity: 0.9;
+        }
+
+        .glass-link {
+            display: inline-flex;
             align-items: center;
-            gap: 8px;
-        }
-
-        .cross-title {
-            color: #f44336;
-            margin: 20px 0 10px 0;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .check-list li::before {
-            content: '✓ ';
-            color: #4caf50;
-            font-weight: bold;
-            margin-right: 5px;
-        }
-
-        .cross-list li::before {
-            content: '• ';
-            color: #f44336;
-            font-weight: bold;
-            margin-right: 5px;
-        }
-
-        /* PRECIO */
-        .price-section {
-            text-align: center;
-            background: linear-gradient(135deg, rgba(255, 215, 0, 0.05), transparent);
-            border: 1px solid rgba(255, 215, 0, 0.3);
-            border-radius: 25px;
-            padding: 30px 20px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            height: 100%;
-        }
-
-        .price-tag .label {
-            display: block;
-            font-size: 0.9rem;
-            color: var(--color-text-secondary);
-            margin-bottom: 5px;
-        }
-
-        .price-tag .amount {
-            font-size: 3rem;
-            font-weight: 800;
-            color: #FFD700;
-            text-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
-        }
-
-        .payment-plan {
-            margin: 15px 0;
-            color: var(--color-text-main);
-        }
-
-        /* BOTONES */
-        .nav-footer {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            margin-top: 40px;
-            padding-bottom: 40px;
-        }
-
-        .cta-button {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-weight: 700;
-            padding: 15px 20px;
-            border-radius: 50px;
-            text-transform: uppercase;
-            text-decoration: none;
-            transition: all 0.2s ease;
-            width: 100%;
-            cursor: pointer;
-        }
-
-        .cta-button.primary {
-            background: linear-gradient(135deg, #FFE45C 0%, #FFC300 45%, #FF9F00 100%);
-            border: none;
-            color: #1a1400;
-            margin-top: 15px;
-            box-shadow: 0 6px 18px rgba(255, 193, 7, 0.35);
-            animation: pulse-gold 2s ease-in-out infinite;
-        }
-
-        .cta-button.primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 10px 25px rgba(255, 193, 7, 0.5);
-            animation-play-state: paused;
-        }
-
-        /* Animación de pulsación para el botón Reserva */
-        @keyframes pulse-gold {
-            0%, 100% {
-                box-shadow: 0 6px 18px rgba(255, 193, 7, 0.35);
-                transform: scale(1);
-            }
-            50% {
-                box-shadow: 0 6px 28px rgba(255, 193, 7, 0.6);
-                transform: scale(1.03);
-            }
-        }
-
-        /* --- BOTÓN CELESTE (MÁS INFORMACIÓN) --- */
-        .cta-button.secondary {
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            /* Borde sutil, sin neón */
-            color: var(--color-text-main);
+            gap: 7px;
+            padding: 9px 14px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.16);
             background: rgba(255, 255, 255, 0.06);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
-            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
-            text-shadow: none;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: background 0.2s ease, transform 0.2s ease;
         }
 
-        .cta-button.secondary:hover {
+        .glass-link:hover {
             background: rgba(255, 255, 255, 0.14);
-            color: #fff;
-            border-color: rgba(255, 255, 255, 0.35);
-            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 5px 15px rgba(0, 0, 0, 0.4);
             transform: translateY(-2px);
         }
 
-        /* --- BOTÓN GRIS (REGRESAR AL INICIO) --- */
-        .cta-button.tertiary {
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            /* Borde gris suave */
-            background: rgba(255, 255, 255, 0.05);
-            /* Fondo sutil para que parezca botón */
-            color: rgba(255, 255, 255, 0.6);
-            /* Gris claro */
+        .photo-credit {
+            margin-top: 12px;
+            color: rgba(255, 255, 255, 0.38);
+            font-size: 0.62rem;
+            letter-spacing: 0.3px;
         }
 
-        .cta-button.tertiary:hover {
-            background: rgba(255, 255, 255, 0.15);
-            color: #fff;
-            /* Se ilumina al pasar el mouse */
-            border-color: rgba(255, 255, 255, 0.5);
-            transform: translateY(-2px);
+        .recap-footer {
+            width: 100%;
+            max-width: 1260px;
+            margin: 0 auto;
+            padding: 30px clamp(18px, 4vw, 44px) 54px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            border-top: 1px solid rgba(255, 255, 255, 0.07);
+            text-align: center;
         }
 
-        .section-mb {
-            margin-bottom: 40px;
+        .recap-footer img {
+            width: 86px;
+            height: auto;
+            opacity: 0.6;
+            margin-bottom: 4px;
         }
 
-        /* Margen para móvil */
+        .recap-footer p {
+            margin: 0;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 0.68rem;
+            letter-spacing: 0.3px;
+        }
+
+        .recap-footer a {
+            color: rgba(255, 255, 255, 0.66);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        /* ANIMACIÓN DE ENTRADA */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+        }
+
+        .reveal.is-visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .hero-img { animation: none; }
+            .scroll-cue span { animation: none; }
+            .pulse-dot { animation: none; }
+            .reveal { opacity: 1; transform: none; transition: none; }
+            .photo-card img { transition: none; }
+        }
 
         /* =========================================
-           4. LAYOUT INTELIGENTE (GRID)
-           ========================================= */
-
-        /* MÓVIL (Por defecto): Todo en columna */
-        .bento-grid {
-            display: flex;
-            flex-direction: column;
+           RESPONSIVE
+        ========================================= */
+        @media (min-width: 640px) {
+            .nav-chip { display: inline-flex; }
         }
 
-        /* DESKTOP (Pantallas grandes): Activamos Grid y cambiamos el orden */
-        @media screen and (min-width: 1024px) {
-            .content-wrapper {
-                max-width: 1200px;
-                margin-left: auto;
-                margin-right: auto;
-                margin-top: 45vh;
+        @media (max-width: 980px) {
+            .bento {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                grid-auto-rows: 180px;
             }
 
-            .bento-grid {
-                display: grid;
-                grid-template-columns: repeat(6, 1fr);
-                gap: 30px;
-                /* Más espacio entre cajas */
-
-                /* TU MAPA SOLICITADO:
-                   Fila 1: Itinerario (3) | Paquete (3)
-                   Fila 2: Experiencia (2) | Requisitos (2) | Precio (2)
-                */
-                grid-template-areas:
-                    "itin itin itin pack pack pack"
-                    "exp  exp  req  req  pri  pri";
+            .bento > * {
+                grid-column: span 2;
+                grid-row: span 1;
             }
 
-            /* Asignamos las áreas */
-            .grid-area-itin {
-                grid-area: itin;
+            .photo-card {
+                grid-column: span 1 !important;
+                grid-row: span 2 !important;
             }
 
-            .grid-area-pack {
-                grid-area: pack;
+            .photo-group {
+                grid-column: span 2 !important;
+                grid-row: span 2 !important;
             }
 
-            .grid-area-exp {
-                grid-area: exp;
+            .intro-card,
+            .timeline-card,
+            .thanks-card {
+                grid-column: span 2 !important;
+                grid-row: span 2 !important;
             }
 
-            .grid-area-req {
-                grid-area: req;
+            .stats-card {
+                grid-column: span 2 !important;
+                grid-row: span 1 !important;
             }
 
-            .grid-area-pri {
-                grid-area: pri;
+            .photo-rain-fan {
+                grid-column: span 2 !important;
+                grid-row: span 2 !important;
             }
 
-            /* Ajustes visuales Desktop */
-            .nav-footer {
-                flex-direction: row;
-                justify-content: center;
-                max-width: 600px;
-                margin: 60px auto;
+            .hero {
+                padding-bottom: 72px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .recap-nav {
+                padding: 14px 16px;
             }
 
-            .section-mb {
-                margin-bottom: 0;
+            .brand-logo {
+                width: 70px;
             }
 
-            .details-box {
-                display: flex;
+            .hero {
+                min-height: 92svh;
+                padding: 0 18px 58px;
+            }
+
+            .hero-img {
+                object-position: center 45%;
+            }
+
+            .hero h1 {
+                font-size: clamp(2.75rem, 15vw, 4.4rem);
+                letter-spacing: -1.5px;
+            }
+
+            .hero-sub {
+                font-size: 0.9rem;
+                line-height: 1.55;
+            }
+
+            .hero-meta {
+                gap: 7px;
+            }
+
+            .pill {
+                min-height: 30px;
+                padding: 5px 10px;
+                font-size: 0.58rem;
+            }
+
+            .hero-credit {
+                right: 18px;
+                bottom: 16px;
+                font-size: 0.58rem;
+            }
+
+            .recap-main {
+                padding-top: 44px;
+            }
+
+            .recap-heading h2 {
+                font-size: clamp(2rem, 10vw, 3rem);
+            }
+
+            .bento {
+                grid-template-columns: 1fr;
+                grid-auto-rows: auto;
+                gap: 14px;
+            }
+
+            .bento > * {
+                grid-column: 1 / -1 !important;
+                grid-row: auto !important;
+            }
+
+            .photo-card {
+                min-height: 300px;
+            }
+
+            .photo-fan {
+                min-height: 220px;
+            }
+
+            .glass-card {
+                padding: 22px;
+            }
+
+            .thanks-card {
+                padding-bottom: 14px;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .thanks-footer {
+                align-items: flex-start;
                 flex-direction: column;
-                /* Volvemos a una sola columna */
-                justify-content: flex-start;
-                /* Alineamos todo al inicio (arriba) */
-                gap: 15px;
-                /* Espacio controlado entre bloques */
-                height: 100%;
-                /* Mantiene el tamaño igual al timeline */
-            }
-
-            .cross-title {
-                margin-top: 20px;
-                /* Le damos un espacio visual al "No incluye" */
-            }
-
-            .details-col {
-                flex: none;
-                /* Quitamos el flex: 1 para que no fuerce tamaños */
-            }
-
-            .grid-area-pack {
-                align-self: start;
-                /* La tarjeta solo crecerá lo necesario y no se estirará por obligación */
-            }
-
-
-
-        }
-
-        /* AJUSTES MÓVILES (Los que ya tenías) */
-        @media screen and (max-width: 768px) {
-            .hero-banner {
-                height: 30vh;
-            }
-
-            .content-wrapper {
-                margin-top: 26vh;
-            }
-
-            .linear-header {
-                padding: 14px 0;
-                flex-wrap: nowrap;
-            }
-
-            .logo-sivar,
-            .logo-casus {
-                width: clamp(80px, 20vw, 100px) !important;
-            }
-
-            .logo-sivar {
-                width: clamp(62px, 16vw, 78px) !important;
-            }
-
-            .linear-header.scrolled .logo-sivar,
-            .linear-header.scrolled .logo-casus {
-                width: clamp(50px, 14vw, 60px) !important;
             }
         }
     </style>
@@ -680,173 +964,262 @@
 
 <body>
 
-    <!-- Fondo (como en el index): una imagen para mobile y otra para desktop -->
-    <img src="assets/images/banner_Web.webp" alt="" class="banner-top banner-top-mobile" aria-hidden="true" loading="lazy" decoding="async" />
-    <img src="assets/images/banner_desktop.webp" alt="" class="banner-top banner-top-desktop" aria-hidden="true" loading="lazy" decoding="async" />
+    <header class="recap-nav" id="recap-nav">
+        <a href="index.html" class="brand-link" aria-label="Formula Sivar - Inicio">
+            <img src="assets/icons/formulasivar_webp_blank_lowquality.webp" alt="Formula Sivar"
+                class="brand-logo" />
+        </a>
+        <div class="nav-right">
+            <span class="nav-chip">GP BRASIL 2026</span>
+            <a href="index.html" class="nav-back">
+                <svg class="nav-back-icon" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M15.75 19L8.75 12L15.75 5" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="square"></path>
+                </svg>
+                Volver al inicio
+            </a>
+        </div>
+    </header>
 
-    <div class="hero-banner"></div>
+    <section class="hero" aria-labelledby="hero-title">
+        <img src="assets/images/gp-brasil/hero-interlagos.webp"
+            alt="Monoplazas de Fórmula 1 compitiendo bajo la lluvia en Interlagos"
+            class="hero-img" fetchpriority="high" decoding="async" />
+        <div class="hero-shade" aria-hidden="true"></div>
 
-    <div class="linear-header">
-        <img src="assets/icons/formulasivar_webp_blank_lowquality.webp" alt="Logo Izq" class="header-logo logo-sivar">
-        <span class="vs-divider">✕</span>
-        <img src="assets/icons/casus_logo.webp" alt="Logo Der" class="header-logo logo-casus">
-    </div>
-
-    <div class="content-wrapper">
-
-        <div class="trip-header">
-            <h1 class="trip-title">GP SÃO PAULO 2026</h1>
-            <h4 class="trip-subtitle">VIAJE GRUPAL OFICIAL</h4>
-            <div class="trip-meta">
-                <span>05 - 10 Noviembre</span>
+        <div class="hero-content">
+            <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> São Paulo · Interlagos · 2026</p>
+            <h1 id="hero-title">Así vivimos<br /><span>el GP de Brasil</span></h1>
+            <p class="hero-sub">
+                La comunidad salvadoreña cruzó el continente para vivir la lluvia, el podio y una carrera
+                inolvidable. Esto fue lo que pasó en Interlagos.
+            </p>
+            <div class="hero-meta" aria-label="Datos del viaje">
+                <span class="pill">05 — 10 Nov 2026</span>
+                <span class="pill">6 días</span>
+                <span class="pill">1 comunidad</span>
             </div>
+            <a href="#recap" class="scroll-cue">
+                Desliza para revivir el viaje <span aria-hidden="true">↓</span>
+            </a>
         </div>
 
-        <div class="bento-grid">
+        <p class="hero-credit">
+            Fotos: <a href="https://www.instagram.com/p/DfnunWymsLL/" target="_blank" rel="noopener">@gracia_b98</a>
+        </p>
+    </section>
 
-            <div class="grid-area-exp section-mb">
-                <div class="glass-card-info">
-                    <h3>🏁 LA EXPERIENCIA</h3>
-                    <p style="color: var(--color-text-secondary); line-height: 1.6;">
-                        La Fórmula 1 no se vive igual desde casa. Este viaje está diseñado para que vivas la carrera
-                        desde la
-                        pista, en la <strong>Tribuna G</strong>, rodeado de una comunidad apasionada y con toda la
-                        logística
-                        resuelta por expertos.
-                    </p>
+    <main class="recap-main" id="recap">
+        <div class="recap-heading reveal">
+            <p class="kicker">Crónica de un viaje</p>
+            <h2>No fue solo una carrera.<br /><span>Fue la comunidad.</span></h2>
+            <p class="lead">
+                Del 5 al 10 de noviembre, un grupo de Formula Sivar se fue hasta São Paulo para vivir el GP de
+                Brasil desde dentro. Hubo vuelos, traslados, fan zone, lluvia, podio y una bandera salvadoreña
+                que se hizo notar en Interlagos.
+            </p>
+        </div>
+
+        <div class="bento">
+            <article class="glass-card card intro-card reveal">
+                <h3>La F1 se vive distinto cuando se comparte.</h3>
+                <p>
+                    Este viaje no fue solo para ver una carrera. Fue para conocer gente nueva, cantar en la
+                    fan zone, mojarse bajo la lluvia y gritar cada vuelta como si estuviéramos en casa.
+                </p>
+                <p class="intro-quote">“No fuimos a ver una carrera. Fuimos a vivirla juntos.”</p>
+            </article>
+
+            <aside class="glass-card card stats-card reveal" aria-label="Datos del viaje">
+                <div class="stats-grid">
+                    <div class="stat">
+                        <span class="num">06</span>
+                        <span class="label">Días de aventura</span>
+                    </div>
+                    <div class="stat">
+                        <span class="num">03</span>
+                        <span class="label">Días de pista</span>
+                    </div>
+                    <div class="stat">
+                        <span class="num">01</span>
+                        <span class="label">Bandera salvadoreña</span>
+                    </div>
+                    <div class="stat">
+                        <span class="num">∞</span>
+                        <span class="label">Recuerdos</span>
+                    </div>
                 </div>
-            </div>
+            </aside>
 
-            <div class="grid-area-itin section-mb">
-                <h2 class="section-title">ITINERARIO</h2>
+            <figure class="photo-card card photo-group reveal">
+                <img src="assets/images/gp-brasil/grupo-bandera.webp"
+                    alt="Comunidad de Formula Sivar con la bandera de El Salvador en el GP de Brasil 2026"
+                    loading="lazy" decoding="async" />
+                <figcaption>
+                    <span class="photo-tag">La comunidad</span>
+                    <span class="photo-caption">El Salvador presente en Interlagos. La bandera no faltó.</span>
+                </figcaption>
+            </figure>
+
+            <figure class="photo-card card photo-selfie reveal">
+                <img src="assets/images/gp-brasil/comunidad-selfie.webp"
+                    alt="Dos miembros de Formula Sivar durante el viaje al GP de Brasil 2026"
+                    loading="lazy" decoding="async" />
+                <figcaption>
+                    <span class="photo-tag">Rumbo a la pista</span>
+                    <span class="photo-caption">Los rostros de un viaje que se volvió recuerdo.</span>
+                </figcaption>
+            </figure>
+
+            <figure class="photo-card card photo-fan reveal">
+                <img src="assets/images/gp-brasil/fan-interlagos.webp"
+                    alt="Aficionada de Formula Sivar en la fan zone de Interlagos"
+                    loading="lazy" decoding="async" />
+                <figcaption>
+                    <span class="photo-tag">Fan zone</span>
+                    <span class="photo-caption">Ambiente, música y comunidad alrededor del circuito.</span>
+                </figcaption>
+            </figure>
+
+            <figure class="photo-card card photo-kitkat reveal">
+                <img src="assets/images/gp-brasil/kitkat.webp"
+                    alt="Aficionada de Formula Sivar con KitKat en el GP de Brasil 2026"
+                    loading="lazy" decoding="async" />
+                <figcaption>
+                    <span class="photo-tag">Pit stop dulce</span>
+                    <span class="photo-caption">KitKat también dijo presente en Interlagos.</span>
+                </figcaption>
+            </figure>
+
+            <figure class="photo-card card photo-podium reveal">
+                <img src="assets/images/gp-brasil/podio.webp"
+                    alt="Aficionada de Formula Sivar en el podio de Interlagos"
+                    loading="lazy" decoding="async" />
+                <figcaption>
+                    <span class="photo-tag">Podio</span>
+                    <span class="photo-caption">El lugar donde se escriben las historias grandes.</span>
+                </figcaption>
+            </figure>
+
+            <figure class="photo-card card photo-lego reveal">
+                <img src="assets/images/gp-brasil/lego.webp"
+                    alt="Aficionada de Formula Sivar con bolsa de LEGO en Interlagos"
+                    loading="lazy" decoding="async" />
+                <figcaption>
+                    <span class="photo-tag">Fan zone</span>
+                    <span class="photo-caption">Hasta los legos entraron en ritmo de GP.</span>
+                </figcaption>
+            </figure>
+
+            <article class="glass-card card timeline-card reveal">
+                <h3>Los días que no se olvidan</h3>
                 <div class="timeline">
                     <div class="timeline-item">
-                        <div class="timeline-date">DÍA 1</div>
-                        <div class="timeline-content">
-                            <h4>Vuelo y Conexión</h4>
-                            <p>Salida grupal San Salvador ✈ São Paulo. Inicio de la aventura.</p>
-                        </div>
+                        <span class="timeline-date">05 Nov</span>
+                        <h4>San Salvador → São Paulo</h4>
+                        <p>Arranca la aventura con el grupo completo.</p>
                     </div>
                     <div class="timeline-item">
-                        <div class="timeline-date">DÍA 2</div>
-                        <div class="timeline-content">
-                            <h4>Prácticas (FP1 / FP2)</h4>
-                            <p>Llegada, check-in y directo a Interlagos.</p>
-                        </div>
+                        <span class="timeline-date">06 Nov</span>
+                        <h4>Llegada a Interlagos</h4>
+                        <p>Primer contacto con el circuito y la fan zone.</p>
                     </div>
                     <div class="timeline-item">
-                        <div class="timeline-date">DÍA 3</div>
-                        <div class="timeline-content">
-                            <h4>🔥 Clasificación</h4>
-                            <p>Definición de parrilla y noche libre en SP.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item highlight-day">
-                        <div class="timeline-date">DÍA 4</div>
-                        <div class="timeline-content">
-                            <h4>🏁 EL GRAN PREMIO</h4>
-                            <p>Carrera oficial + Celebración post-evento.</p>
-                        </div>
+                        <span class="timeline-date">07 Nov</span>
+                        <h4>Clasificación bajo la lluvia</h4>
+                        <p>La lluvia apareció y le puso drama a la qualy.</p>
                     </div>
                     <div class="timeline-item">
-                        <div class="timeline-date">DÍA 5</div>
-                        <div class="timeline-content">
-                            <h4>City Tour</h4>
-                            <p>Conocemos la ciudad, cultura y compras.</p>
-                        </div>
+                        <span class="timeline-date">08 Nov</span>
+                        <h4>GP de São Paulo</h4>
+                        <p>Carrera, podio y celebración con la comunidad.</p>
                     </div>
                     <div class="timeline-item">
-                        <div class="timeline-date">DÍA 6</div>
-                        <div class="timeline-content">
-                            <h4>Retorno</h4>
-                            <p>Vuelo de regreso a casa.</p>
-                        </div>
+                        <span class="timeline-date">10 Nov</span>
+                        <h4>Regreso a casa</h4>
+                        <p>Vuelta a El Salvador con historias para contar.</p>
                     </div>
                 </div>
-            </div>
+            </article>
 
-            <div class="grid-area-pack section-mb">
-                <h2 class="section-title">TU PAQUETE</h2>
-                <div class="glass-card-info details-box">
-                    <div class="details-col">
-                        <h4 class="check-title">
-                            TODO INCLUIDO
-                        </h4>
-                        <ul class="check-list">
-                            <li>Vuelo Ida/Vuelta (SAL-GRU)</li>
-                            <li>Hotel 3★ (5 Noches + Desayuno)</li>
-                            <li><strong>Entradas F1 (3 Días - Tribuna G)</strong></li>
-                            <li>Todos los traslados (Aero/Hotel/Pista)</li>
-                            <li>City Tour Guiado</li>
-                            <li>Coordinador Casus</li>
-                        </ul>
-                    </div>
-                    <div class="details-col">
-                        <h4 class="cross-title">
-                            NO INCLUYE
-                        </h4>
-                        <ul class="cross-list">
-                            <li>Almuerzos y Cenas</li>
-                            <li>Gastos Personales</li>
-                            <li>Seguro de Viaje</li>
-                            <li>Equipaje Facturado</li>
-                        </ul>
-                    </div>
+            <figure class="photo-card card photo-rain reveal">
+                <img src="assets/images/gp-brasil/lluvia-track.webp"
+                    alt="Aficionado con poncho bajo la lluvia en Interlagos"
+                    loading="lazy" decoding="async" />
+                <figcaption>
+                    <span class="photo-tag">La lluvia</span>
+                    <span class="photo-caption">Interlagos siempre tiene un plan: agua, drama y emoción.</span>
+                </figcaption>
+            </figure>
+
+            <article class="glass-card card thanks-card reveal">
+                <div>
+                    <p class="kicker">Gracias totales</p>
+                    <h3>A quienes hicieron posible este viaje.</h3>
+                    <p>
+                        Gracias a Casus Viajes por la logística, a la comunidad por la energía y a cada persona
+                        que se subió a esta aventura. Nos vemos en la próxima.
+                    </p>
+                    <p class="photo-credit">Fotografías: @gracia_b98 · Publicación original en Instagram.</p>
                 </div>
-            </div>
-
-            <div class="grid-area-req section-mb">
-                <h2 class="section-title" style="display:none;">REQUISITOS</h2>
-                <div class="glass-card-info">
-                    <h3 style="margin-bottom:15px; color:var(--color-text-main);">📄 REQUISITOS</h3>
-                    <ul class="clean-list">
-                        <li>• Pasaporte Vigente</li>
-                        <li>• Vacuna Fiebre Amarilla</li>
-                        <li>• <strong>Sin Visa</strong> (SV)</li>
-                        <li>• Edad: 18+</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="grid-area-pri section-mb">
-                <div class="price-section">
-                    <div class="price-tag">
-                        <span class="label">INVERSIÓN TOTAL</span>
-                        <span class="amount">$3,000 <small>USD</small></span>
-                    </div>
-
-                    <div class="payment-plan">
-                        <p>Reserva con <strong>$300</strong> y paga en cuotas.</p>
-                    </div>
-
-                    <a href="https://wa.me/+50377865315?text=Hola,%20necesito%20más%20info%20del%20GP%20Brasil"
-                        target="_blank" rel="noopener" class="cta-button primary">
-                        RESERVAR CUPO
+                <div class="thanks-footer">
+                    <img src="assets/icons/casus_logo.webp" alt="Casus Viajes" class="casus-logo" loading="lazy" />
+                    <a href="https://www.instagram.com/p/DfnunWymsLL/" target="_blank" rel="noopener"
+                        class="glass-link">
+                        Ver publicación original ↗
                     </a>
                 </div>
-            </div>
+            </article>
 
+            <figure class="photo-card card photo-rain-fan reveal">
+                <img src="assets/images/gp-brasil/lluvia-fan.webp"
+                    alt="Aficionada de Formula Sivar con poncho bajo la lluvia en el GP de Brasil"
+                    loading="lazy" decoding="async" />
+                <figcaption>
+                    <span class="photo-tag">Sin rendirse</span>
+                    <span class="photo-caption">El poncho se volvió parte del uniforme.</span>
+                </figcaption>
+            </figure>
         </div>
-        <div class="nav-footer">
-            <a href="https://www.casusviajes.com/brasilgp" target="_blank" rel="noopener" class="cta-button secondary">
-                MÁS INFORMACIÓN
-            </a>
-            <a href="index.html" class="cta-button tertiary">
-                Regresar al Inicio
-            </a>
-        </div>
+    </main>
 
-    </div>
+    <footer class="recap-footer">
+        <img src="assets/icons/formulasivar_webp_blank_lowquality.webp" alt="Formula Sivar" loading="lazy" />
+        <p>Formula Sivar · Comunidad de Fórmula 1 en El Salvador</p>
+        <p>
+            Fotografías de <a href="https://www.instagram.com/p/DfnunWymsLL/" target="_blank"
+                rel="noopener">@gracia_b98</a>.
+        </p>
+    </footer>
 
-    <script src="js/app.js?v=19"></script>
     <script>
-        const headerBar = document.querySelector('.linear-header');
+        const nav = document.getElementById("recap-nav");
         const onScroll = () => {
-            if (!headerBar) return;
-            headerBar.classList.toggle('scrolled', window.scrollY > 40);
+            if (!nav) return;
+            nav.classList.toggle("scrolled", window.scrollY > 30);
         };
-        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener("scroll", onScroll, { passive: true });
         onScroll();
+
+        const revealElements = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+
+            revealElements.forEach((el, index) => {
+                el.style.transitionDelay = `${Math.min(index % 6, 5) * 55}ms`;
+                observer.observe(el);
+            });
+        } else {
+            revealElements.forEach((el) => el.classList.add("is-visible"));
+        }
     </script>
 </body>
 

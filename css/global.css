@@ -213,7 +213,8 @@ img {
 
 /* Imágenes concretas (antes inline) → ::before */
 .bento-brasil::before {
-    background-image: url('../assets/images/glasscards/card_2.webp');
+    background-image: url('../assets/images/gp-brasil/kitkat-card.webp?v=2');
+    background-position: center center;
 }
 
 .bento-splits .split-card:first-child::before {
