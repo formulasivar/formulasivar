@@ -971,3 +971,120 @@ header.site-header img.logo {
         -webkit-backdrop-filter: blur(16px) saturate(150%);
     }
 }
+
+/* =========================================
+   AJUSTES RESPONSIVE DESKTOP / LAPTOP
+   Escalado proporcional para pantallas de
+   1024px en adelante. Móvil y tablet (<=1023px)
+   conservan intactos sus estilos.
+   ========================================= */
+@media (min-width: 1024px) {
+    .card-overlay {
+        padding: clamp(16px, 1.7vw, 25px);
+        padding-right: 18%;
+    }
+
+    .card-title {
+        font-size: clamp(0.85rem, 1.35vw, 1.3rem);
+    }
+
+    .card-title-lg {
+        font-size: clamp(1.7rem, 2.7vw, 3.4rem);
+        letter-spacing: clamp(1px, 0.16vw, 2.5px);
+    }
+
+    .card-subtitle {
+        font-size: clamp(0.75rem, 1vw, 1rem);
+        letter-spacing: clamp(1px, 0.12vw, 1.8px);
+    }
+
+    .card-description {
+        font-size: clamp(0.65rem, 1.1vw, 0.85rem);
+    }
+
+    .split-card .card-overlay {
+        padding: clamp(12px, 1.2vw, 15px);
+        padding-top: clamp(18px, 2vw, 28px);
+        padding-right: clamp(12px, 1.2vw, 15px);
+    }
+
+    .split-card .card-title {
+        font-size: clamp(0.75rem, 1.05vw, 0.95rem);
+    }
+
+    .split-card .card-title-lg {
+        font-size: clamp(1.35rem, 2.2vw, 2.2rem);
+    }
+
+    .split-card .card-description {
+        font-size: clamp(0.58rem, 0.9vw, 0.72rem);
+    }
+
+    .bento-splits .split-card:last-child .card-title-lg {
+        font-size: clamp(0.95rem, 1.6vw, 1.4rem);
+        letter-spacing: 0.8px;
+    }
+
+    .bento-splits .split-card:last-child .card-subtitle {
+        font-size: clamp(0.55rem, 0.85vw, 0.75rem);
+        letter-spacing: 0.7px;
+    }
+
+    .split-card .glass-circle-icon {
+        width: clamp(30px, 2.8vw, 40px);
+        height: clamp(30px, 2.8vw, 40px);
+        bottom: clamp(8px, 1vw, 12px);
+        right: clamp(8px, 1vw, 12px);
+        padding: 5px;
+    }
+
+    /* Banner ancho completo */
+    .banner-mode {
+        height: clamp(80px, 10vh, 100px);
+    }
+
+    .banner-mode .card-title {
+        font-size: clamp(0.85rem, 1.15vw, 1.1rem);
+    }
+
+    .banner-mode .card-description {
+        font-size: clamp(0.65rem, 1vw, 0.75rem);
+    }
+
+    .banner-mode .card-logo {
+        height: clamp(25px, 2.5vw, 35px);
+    }
+
+    .banner-mode .glass-circle-icon {
+        width: clamp(36px, 3.3vw, 45px) !important;
+        height: clamp(36px, 3.3vw, 45px) !important;
+        right: clamp(12px, 1.5vw, 20px);
+        padding: 8px;
+    }
+
+    /* Banners divididos (mitad de ancho) */
+    .banner-split-container .banner-mode .card-overlay {
+        padding: 0 clamp(36px, 3.4vw, 46px) 0 clamp(8px, 1.2vw, 16px);
+    }
+
+    .banner-split-container .banner-mode .card-description {
+        font-size: clamp(0.5rem, 0.9vw, 0.68rem);
+        max-width: 100%;
+    }
+
+    .banner-split-container .banner-mode .card-logo {
+        height: clamp(20px, 2.3vw, 30px);
+        margin-bottom: 3px;
+    }
+
+    .banner-split-container .banner-mode .glass-circle-icon {
+        width: clamp(24px, 2.2vw, 30px) !important;
+        height: clamp(24px, 2.2vw, 30px) !important;
+        right: clamp(8px, 1vw, 14px) !important;
+        padding: 4px;
+    }
+
+    .futuristic-btn {
+        font-size: clamp(0.95rem, 1.25vw, 1.15rem);
+    }
+}

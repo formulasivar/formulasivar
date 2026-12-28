@@ -321,3 +321,31 @@
         padding-left: 0;
     }
 }
+
+/* =========================================
+   AJUSTES DESKTOP / LAPTOP (LANDYARD)
+   Escala el texto para que no se desborde
+   en pantallas de 1024px en adelante.
+   Móvil y tablet (<=1023px) no se tocan.
+   ========================================= */
+@media (min-width: 1024px) {
+    .ly-copy {
+        padding: clamp(24px, 3.5vw, 60px);
+    }
+
+    .ly-copy h2 {
+        font-size: clamp(1.6rem, 3.2vw, 4rem);
+        letter-spacing: 0.8px;
+        line-height: 1.05;
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+
+    .ly-copy p {
+        font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+    }
+
+    .ly-list li {
+        font-size: clamp(0.85rem, 1.1vw, 1rem);
+    }
+}
