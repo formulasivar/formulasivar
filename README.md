@@ -7,7 +7,7 @@ Sitio web oficial de **Formula Sivar**, la comunidad de Fórmula 1 y Motor Sport
 ## Contenido del sitio
 
 - **Inicio (`index.html`):** presentación de la comunidad, accesos a redes sociales, próximos eventos y calendario de la temporada.
-- **Calendario de temporada (`temp-2026.html`):** calendario interactivo de carreras y actividades (contenido 2027).
+- **Calendario de temporada (`temporada.html`):** calendario interactivo por temporadas (2027, 2026 y 2025) con eventos y galerías por año.
 - **Grandes Premios (`gp-brasil.html`, etc.):** páginas de cobertura por evento con diseño dedicado.
 - **Podcast (`podcast.html`):** episodios y enlaces de escucha.
 - **Radio (`radio.html`):** reproductor y banners destacados en el home.
@@ -19,7 +19,7 @@ Redes integradas: Instagram, Telegram, WhatsApp (canal), TikTok, YouTube, Amazon
 
 - **Sitio 100 % estático:** HTML, CSS y JavaScript vanilla, sin frameworks ni dependencias de build. Carga rápida y hosting gratuito.
 - **Responsive:** layout bento en desktop (2 columnas) y apilado en móvil, con banners dedicados (`banner_desktop.webp` / `banner_Web.webp`).
-- **Estilos:** efecto glassmorphism, CSS modular por página (`global.css`, `home.css`, `calendar-2026.css`, `podcast.css`, `radio.css`, `landyard.css`).
+- **Estilos:** efecto glassmorphism, CSS modular por página (`global.css`, `home.css`, `temporada.css`, `podcast.css`, `radio.css`, `landyard.css`).
 - **Interactividad:** contador de eventos, slider de calendario y reproductor de radio en JS vanilla (`app.js`, `radio.js`).
 - **SEO:** meta tags, Open Graph / Twitter Cards, `robots.txt`, `sitemap.xml` e H1 semántico.
 - **Analítica:** Umami (`cloud.umami.is`) para medición de visitas sin cookies invasivas.
@@ -29,7 +29,7 @@ Redes integradas: Instagram, Telegram, WhatsApp (canal), TikTok, YouTube, Amazon
 
 ```text
 ├── index.html          # Home
-├── temp-2026.html      # Calendario temporada
+├── temporada.html      # Calendario por temporadas
 ├── gp-brasil.html      # Cobertura por GP (plantilla por evento)
 ├── podcast.html        # Podcast
 ├── radio.html          # Radio
